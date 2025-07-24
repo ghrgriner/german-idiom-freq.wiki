@@ -1,3 +1,7 @@
+Table 1 below shows the distribution of the estimated corpus frequency for the 
+idioms. For example, there are 9 idioms that appear in the corpus more than
+(an estimated) 1024 times.
+
 **Table 1: Number of Idioms With Given Frequency or Estimated Frequency in Corpus**
 
 |Estimated Frequency in Corpus|Count|Cumulative Count|
@@ -16,6 +20,20 @@
 |1|411|1697|
 |0|1527|3224|
 |Total|3224||
+
+Listing 1 below shows the top 50 idioms by descending estimated frequency.
+It is derived by sorting the file in the `output/` folder by descending `n_final`.
+The 'Source' column in the table is not in the output file but is derived from
+the `link_de` and `link_en` columns in this file and therefore indicates whether
+the given idiom is in the German language Wiktionary (`de`), English-language
+Wiktionary (`en`) or both (`de+en`).
+
+The regular expression groups (`re1` field) used to generate the automated counts
+are not shown in this listing for space reasons. Note that in some cases these
+regular expression groups are more restrictive than shown by the headword. For
+example, for the headword 'handeln', the actual search is meant to capture some
+variant of 'es handelt sich um etwas'. The search for the headword 'möglich' is
+meant to capture some variant of 'alle(s) möglich- [Plural Noun]'.
 
 **Listing 1: Top-50 Idioms By Descending Estimated Frequency (`n_final`)**
 |`headword`|Source|`n_final`|`n_manual_cmt`|`main_form`|`related_headword`|
