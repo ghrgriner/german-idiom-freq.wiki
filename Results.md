@@ -35,7 +35,7 @@ example, for the headword 'handeln', the actual search is meant to capture some
 variant of 'es handelt sich um etwas'. The search for the headword 'möglich' is
 meant to capture some variant of 'alle(s) möglich- [Plural Noun]'.
 
-See the repository [README](../README.md) for documentation on the fields
+See the repository [README](https://github.com/ghrgriner/german-idiom-freq) for documentation on the fields
 listed and the limitations of the approach to estimating the idiom frequency.
 
 **Listing 1: Top-50 Idioms By Descending Estimated Frequency (`n_final`)**
