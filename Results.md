@@ -25,8 +25,8 @@ Listing 1 below shows the top 50 idioms by descending estimated frequency.
 It is derived by sorting the file in the `output/` folder by descending `n_final`.
 The 'Source' column in the table is not in the output file but is derived from
 the `link_de` and `link_en` columns in this file and therefore indicates whether
-the given idiom is in the German language Wiktionary (`de`), English-language
-Wiktionary (`en`) or both (`de+en`).
+the given idiom was in the idiom categories in the German-language Wiktionary (`de`),
+the English-language Wiktionary (`en`) or both (`de+en`).
 
 The regular expression groups (`re1` field) used to generate the automated counts
 are not shown in this listing for space reasons. Note that in some cases these
