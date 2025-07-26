@@ -4,22 +4,25 @@ idioms. For example, there are 9 idioms that appear in the corpus more than
 
 **Table 1: Number of Idioms With Given Frequency or Estimated Frequency in Corpus**
 
-|Estimated Frequency in Corpus|Count|Cumulative Count|
-|:----:|----:|---:|
-|8192-16383|1|1|
-|1024-2047|8|9|
-|512-1023|13|22|
-|256-511|21|43|
-|128-255|40|83|
-|64-127|95|178|
-|32-63|116|294|
-|16-31|149|443|
-|8-15|216|659|
-|4-7|291|950|
-|2-3|336|1286|
-|1|411|1697|
-|0|1527|3224|
-|Total|3224||
+|Estimated Frequency in Corpus|Count|Cumulative Count|Main Form Count [a]|Main Form Cumulative Count [a]|
+|:----:|----:|---:|---:|---:|
+|8192-16383|1|1|1|1|
+|1024-2047|8|9|8|9|
+|512-1023|13|22|13|22|
+|256-511|21|43|18|40|
+|128-255|39|82|38|78|
+|64-127|95|177|89|167|
+|32-63|116|293|104|271|
+|16-31|149|442|143|414|
+|8-15|216|658|199|613|
+|4-7|291|949|264|877|
+|2-3|336|1285|304|1181|
+|1|412|1697|376|1557|
+|0|1527|3224|1230|2787|
+|Total|3224||2787||
+
+[a] Excludes idioms that are close variants of other idioms in the list. That is, this counts idioms where `main_form=='' or main_form=headword`.
+
 
 Listing 1 below shows the top 50 idioms by descending estimated frequency.
 It is derived by sorting the file in the `output/` folder by descending `n_final`.
