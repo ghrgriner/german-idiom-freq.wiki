@@ -3,6 +3,20 @@ idioms. For example, there are 9 idioms that appear in the corpus more than
 (an estimated) 1024 times.
 
 **Table 1: Number of Idioms With Given Frequency or Estimated Frequency in Corpus**
+|8192-16383|1|1|1|1|
+|1024-2047|8|9|8|9|
+|512-1023|13|22|13|22|
+|256-511|21|43|18|40|
+|128-255|39|82|38|78|
+|64-127|95|177|89|167|
+|32-63|116|293|104|271|
+|16-31|149|442|143|414|
+|8-15|216|658|199|613|
+|4-7|291|949|264|877|
+|2-3|336|1285|304|1181|
+|1|412|1697|376|1557|
+|0|1527|3224|1230|2787|
+|Total|3224||2787||
 
 |Estimated Frequency in Corpus|Count|Cumulative Count|Main Form Count [a]|Main Form Cumulative Count [a]|
 |:----:|----:|---:|---:|---:|
@@ -80,17 +94,17 @@ listed and the limitations of the approach to estimating the idiom frequency.
 |in Betracht ziehen|de+en|316||in Betracht ziehen|
 |von vornherein|de|286||von vornherein|
 |etwas in Brand setzen|de|279||etwas in Brand setzen|
-|in Kauf nehmen|de+en|275||etwas in Kauf nehmen|
 |etwas in Kauf nehmen|de|275||etwas in Kauf nehmen|
+|in Kauf nehmen|de+en|275||etwas in Kauf nehmen|
 |als ob|de|273|||
 |bei jemandem sein|en|259|0/200*103743 found, so assume 0.5 matches||
 |jemanden unter Druck setzen|de|258|||
-|zu Tode kommen|de+en|257|||
 |möglich|en|257|||
+|zu Tode kommen|de+en|257|||
 |den Tod finden|de|249|||
 |im Spiel sein|de|246|||
 |zum Vorschein kommen|de|241||zum Vorschein kommen|
-|zwischen den Jahren|de|237|||
 |Anteil nehmen|en|226|||
 |in Ungnade fallen|en|219|||
 |auf jeden Fall|de|215|||
+|rund um die Uhr|en|209|||
